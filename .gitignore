@@ -1,0 +1,8 @@
+*.txt
+!CMakeLists.txt
+build/
+*.exe
+*.o
+
+.vscode/
+
